@@ -1,0 +1,20 @@
+1 install oracle jdk8
+wget  --no-cookies --header "Cookie: oraclelicense=accept-securebackup-cookie;" 
+download.oracle.com/otn-pub/java/jdk/8u144-b01/090f390dda5b47b9b721c7dfaa008135/jdk-8u144-linux-i586.tar.gz
+cp -r xxx /usr/local/java
+
+vim ~/.bashrc
+export JAVA_HOME=/usr/local/jdk　　　　----这里按照自己的路径更改添加
+export JRE_HOME=${JAVA_HOME}/jre
+export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
+export PATH=${JAVA_HOME}/bin:$PATH
+source ~/.bashrc
+java -version
+
+2 install mysql5.7
+https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-14-04
+
+wget http://dev.mysql.com/get/mysql-apt-config_0.6.0-1_all.deb
+sudo dpkg -i mysql-apt-config_0.6.0-1_all.deb
+apt-get update
+apt-get install mysql-server
