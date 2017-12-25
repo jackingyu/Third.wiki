@@ -1,7 +1,7 @@
 1 install oracle jdk8
 * wget  --no-cookies --header "Cookie: oraclelicense=accept-securebackup-cookie;" 
-download.oracle.com/otn-pub/java/jdk/8u144-b01/090f390dda5b47b9b721c7dfaa008135/jdk-8u144-linux-i586.tar.gz
-* cp -r xxx /usr/local/java
+http://download.oracle.com/otn-pub/java/jdk/8u152-b16/aa0333dd3019491ca4f6ddbe78cdb6d0/jdk-8u152-linux-i586.tar.gz?AuthParam=1514169785_538b7f7d3eac1c4ec581a2ad266dde03
+* cp -r xxx /usr/local/java or tar -zxvf jdk-7u60-linux-x64.gz -C /usr/lib/jvm
 
 * vim ~/.bashrc
 * export JAVA_HOME=/usr/local/jdk　　　　----这里按照自己的路径更改添加
