@@ -3,7 +3,7 @@
 * ant configureserver
   init environment
 * ant init -Denv=local for local
-  ant init -Denv=dev for dev
+  ant init -Denv=dev for dev(this step is to inital the configure file of ant databasegen)
 *  ant databasegen->generate database
   ant codegen ->generate model
 *  mvn clean package ->deploy war
