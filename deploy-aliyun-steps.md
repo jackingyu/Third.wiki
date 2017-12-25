@@ -22,3 +22,5 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-
 CREATE DATABASE IF NOT EXISTS yourdbname DEFAULT CHARSET utf8 COLLATE utf8_general_ci;
 CREATE USER 'blaimar'@'%' IDENTIFIED BY 'blaimar123'
 GRANT ALL PRIVILEGES ON blaimar.* TO 'blaimar'@'%'
+4 apt-get install maven
+apt-get install git
