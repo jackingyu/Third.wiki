@@ -18,3 +18,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-
 * sudo dpkg -i mysql-apt-config_0.6.0-1_all.deb
 * apt-get update
 * apt-get install mysql-server
+3 create database
+CREATE DATABASE IF NOT EXISTS yourdbname DEFAULT CHARSET utf8 COLLATE utf8_general_ci;
+CREATE USER 'blaimar'@'%' IDENTIFIED BY 'blaimar123'
+GRANT ALL PRIVILEGES ON blaimar.* TO 'blaimar'@'%'
