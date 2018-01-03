@@ -24,3 +24,7 @@ CREATE USER 'blaimar'@'%' IDENTIFIED BY 'blaimar123'
 GRANT ALL PRIVILEGES ON blaimar.* TO 'blaimar'@'%'
 4 apt-get install maven
 apt-get install git
+5 mysql workbench connect to aliyun server
+ adding KexAlgorithms on sshd_config and restart ssh service.
+KexAlgorithms curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1
+
