@@ -28,3 +28,15 @@ apt-get install git
  adding KexAlgorithms on sshd_config and restart ssh service.
 KexAlgorithms curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1
 
+Regualr deploy
+git fetch --all  
+git reset --hard origin/master 
+git pull
+
+. ./setantenv.sh
+ant init -Denv=dev
+ant codegen(ant databasegen---this would destory the database)
+mvn clean package -Pdev
+. ./server.sh run
+
+
