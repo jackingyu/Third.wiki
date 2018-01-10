@@ -37,6 +37,6 @@ git pull
 ant init -Denv=dev
 ant codegen(ant databasegen---this would destory the database)
 mvn clean package -Pdev
-. ./server.sh run
+. ./server.sh start or . ./server.sh debug
 
 
